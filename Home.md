@@ -1,1 +1,1 @@
-Welcome to the nazurin wiki!
+Welcome to the nazurin wiki! View the article you want from the sidebar.
