@@ -1,7 +1,10 @@
 ### Configuration
-- `STORAGE`: `['Mega']`
-- `MEGA_USER`: login email
-- `MEGA_PASS`: login password
+#### `STORAGE`
+Append `'Mega'`
+#### `MEGA_USER`
+Login email
+#### `MEGA_PASS`
+Login password
 
 ### Encoding Issue
 
