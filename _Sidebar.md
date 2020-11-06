@@ -1,3 +1,6 @@
+## Basics
+1. [Configuration](https://github.com/y-young/nazurin/wiki/Configuration)
+
 ## Site
 1. [Pixiv](https://github.com/y-young/nazurin/wiki/Pixiv)
 
