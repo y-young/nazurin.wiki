@@ -90,7 +90,7 @@ Supported storage:
 
 |   Name  |                          Usage                         |   Config   |           Note          |
 | :-------: | :--------------------------------------------------: | :--------: | :---------------------: |
-|   Local  | Append `'Local'` to `STORAGE` |   `'Local'`  |         Default         |
+|   Local  | Append `'Local'` to `STORAGE` |   `Local`  |         Default         |
 | MEGA |   <https://github.com/y-young/nazurin/wiki/MEGA>   | `Mega` |                         |
 |  Google Drive  |              <https://github.com/y-young/nazurin/wiki/Google-Drive>              |   `GoogleDrive`  |  |
 
