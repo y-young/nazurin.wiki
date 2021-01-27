@@ -82,7 +82,7 @@ You can also implement your own database driver by creating a file under `databa
 
 String, evaluated to list.
 
-Type of storage, default is `[]` which only uses `DOWNLOAD_DIR` as local storage.
+Type of storage, default is `['Local']` which only uses `DOWNLOAD_DIR` as local storage.
 
 Append the types of storage to the list, eg: `['Mega']`, `['Mega', 'GoogleDrive']`
 
@@ -90,7 +90,7 @@ Supported storage:
 
 |   Name  |                          Usage                         |   Config   |           Note          |
 | :-------: | :--------------------------------------------------: | :--------: | :---------------------: |
-|   Local  | Set `STORAGE = []` |   `[]`  |         Default         |
+|   Local  | Append `'Local'` to `STORAGE` |   `'Local'`  |         Default         |
 | MEGA |   <https://github.com/y-young/nazurin/wiki/MEGA>   | `Mega` |                         |
 |  Google Drive  |              <https://github.com/y-young/nazurin/wiki/Google-Drive>              |   `GoogleDrive`  |  |
 
