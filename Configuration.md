@@ -32,12 +32,36 @@ Telegram channel ID used for storing _messages_, messages sent to bot and contai
 
 ### ADMIN_ID
 
-Telegram user ID(_not_ username) of the admin, bot functions are restricted to admin user.
+Telegram user ID(_not_ username) of the admin, separated by a comma, bot functions are restricted to admin user.
+
+If `ADMIN_ID` and `ADMIN_USERNAME` are both unset, bot will become publicly available.
+
+eg:
+```bash
+export ADMIN_ID=111111 # single admin
+export ADMIN_ID=111111,222222,333333 # multiple admins
+```
 
 > Tips:
 >
 > 1.  You can get your User ID & Channel ID via [@GetIDs Bot](https://t.me/getidsbot/)
 > 2.  You need to add your bot to channel administrators
+
+### ADMIN_USERNAME
+
+Telegram username of the admin, separated by a comma, **will not work if `ADMIN_ID` is present.**
+
+If `ADMIN_ID` and `ADMIN_USERNAME` are both unset, bot will become publicly available.
+
+eg:
+```bash
+export ADMIN_USERNAME=admin1 # single admin
+export ADMIN_USERNAME=admin1,admin2,admin3 # multiple admins
+```
+
+### GROUP_ID
+
+Telegram group ID, separated by a comma. Users in this group will be able to use the bot __in group chat__.
 
 ### DATABASE
 
