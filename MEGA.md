@@ -17,3 +17,6 @@ Due to unknown reasons, there're encoding issues with special filenames (e.g.:sp
 5.  Problem solved
 
 > Of course you can modify filename format to avoid this problem
+
+### Troubleshooting
+After updating `STORAGE_DIR`, you need to delete the `destination` entry of MEGA document from database for it to take effect.
