@@ -93,5 +93,6 @@ Supported storage:
 |   Local  | Append `'Local'` to `STORAGE` |   `Local`  |         Default         |
 | MEGA |   <https://github.com/y-young/nazurin/wiki/MEGA>   | `Mega` |                         |
 |  Google Drive  |              <https://github.com/y-young/nazurin/wiki/Google-Drive>              |   `GoogleDrive`  |  |
+|  OneDrive   |     <https://github.com/y-young/nazurin/wiki/OneDrive>  | `OneDrive`  | |
 
 Implement other storage by creating a file under `storage` with a `store` function.
