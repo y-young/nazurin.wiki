@@ -13,3 +13,4 @@
 ## Storage
 1. [MEGA](https://github.com/y-young/nazurin/wiki/MEGA)
 2. [Google Drive](https://github.com/y-young/nazurin/wiki/Google-Drive)
+3. [OneDrive](https://github.com/y-young/nazurin/wiki/OneDrive)
