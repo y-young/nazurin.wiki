@@ -86,4 +86,6 @@ The **Refresh Token** you got in the final step
 
 > This refresh token is only for first-time authorization, after which the bot will update the tokens automatically
 
+> Tips: After enabling Two-factor Authentication, you may need to retrieve your refresh token again.
+
 (By [@weremexii](https://github.com/weremexii/))
