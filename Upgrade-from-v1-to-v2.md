@@ -27,10 +27,35 @@ On heroku, add a buildpack to your application:
 ## Changes
 
 ### Authorization
-    - Add `ALLOW_ID`
-    - `ADMIN_USERNAME` -> `ALLOW_USERNAME`
-    - `GROUP_ID` -> `ALLOW_GROUP`
-    - User IDs & usernames both works now
+- Add `ALLOW_ID` to replace `ADMIN_ID`
+
+  Set IDs of users with whom you want to share, separated by commas.
+
+  e.g.: `ALLOW_ID=12345,23456,34567`
+
+  Default is none.
+
+- Add `ADMIN_USERNAME` to replace `ALLOW_USERNAME`
+
+  Set usernames of users with whom you want to share, without `@`, separated by commas.
+
+  e.g.: `ALLOW_USERNAME=user1,user2,user3`
+
+  Default is none.
+
+- `ALLOW_GROUP` is renamed to `GROUP_ID`
+
+  Set IDs of groups in which all members have access to this bot, separated by commas.
+
+  e.g.: `GROUP_ID=-12345,-23456`
+
+- `ADMIN_ID`
+
+  You still need `ADMIN_ID` in order to receive error reports and have access to some restricted commands.
+
+- User IDs & usernames both works now
+
+  While v1 supports either user ID or username, you may use both in v2.
 
 ### Storage
 - Configurable option `STORAGE` is now a string seperated by commas(`,`).
@@ -44,7 +69,7 @@ On heroku, add a buildpack to your application:
   STORAGE = Mega,GoogleDrive
   ```
 
-- Local storage using `DOWNLOAD_DIR` is not an independent storage
+- Local storage using `DOWNLOAD_DIR` is now an independent storage
 
   To use local storage, append `Local` to `STORAGE`, e.g.: `STORAGE=Local,Mega`
 
@@ -57,6 +82,7 @@ On heroku, add a buildpack to your application:
   ```
 
 ## Enhancement
+- Enhanced folder structure
 - Switch to asyncio for better performance
 - Retry when hitting flooding limits
 - Retry for more network requests
