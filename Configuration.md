@@ -8,60 +8,100 @@ API token of your bot, can be obtained from [@BotFather](https://t.me/BotFather)
 
 ### WEBHOOK_URL
 
-Webhook URL to be set for Telegram server.
+Webhook URL to be set for Telegram server, must end with `/`. e.g.: `https://xxx.herokuapp.com/`
 
 ### PORT
 
 Webhook port, automatically set if on Heroku.
 
-### DOWNLOAD_DIR
-
-Local directory to store downloaded images, will be created if not exists.
-
 ### STORAGE_DIR
 
 Storage directory, can be local or remote, will be created if not exists.
 
-### ALBUM_ID
-
-Telegram channel ID used for storing _files_.
+Default: `Pictures`
 
 ### GALLERY_ID
+
+**Notice: You need to add your bot to channel administrators**
 
 Telegram channel ID used for storing _messages_, messages sent to bot and containing URL entities will be forwarded here for reviewing.
 
 ### ADMIN_ID
 
-Telegram user ID(_not_ username) of the admin, separated by a comma, bot functions are restricted to admin user.
-
-If `ADMIN_ID` and `ADMIN_USERNAME` are both unset, bot will become publicly available.
+Telegram user ID(_not_ username) of the admin, some bot functions are restricted to admin user.
 
 eg:
 ```bash
-export ADMIN_ID=111111 # single admin
-export ADMIN_ID=111111,222222,333333 # multiple admins
+export ADMIN_ID=111111
 ```
+
+### IS_PUBLIC
+
+Whether to make this bot public, can be `true` or `false`.
+
+Default: `false`
+
+_Added in v2_
+
+### ALLOW_ID
+
+Telegram user ID of the allowed users other than admin, separated by a comma, **ignored if `IS_PUBLIC=true`**.
+
+e.g.:
+```bash
+export ALLOW_ID=12345
+export ALLOW_USERNAME=12345,23456,34567
+```
+
+_Changed in v2_
 
 > Tips:
 >
-> 1.  You can get your User ID & Channel ID via [@GetIDs Bot](https://t.me/getidsbot/)
-> 2.  You need to add your bot to channel administrators
+> You can get your User ID & Channel ID via [@GetIDs Bot](https://t.me/getidsbot/)
 
-### ADMIN_USERNAME
+### ALLOW_USERNAME
 
-Telegram username of the admin, separated by a comma, **will not work if `ADMIN_ID` is present.**
+Telegram username of the allowed users other than admin, without `@` prefix, separated by a comma, **ignored if `IS_PUBLIC=true`**.
 
-If `ADMIN_ID` and `ADMIN_USERNAME` are both unset, bot will become publicly available.
-
-eg:
+e.g.:
 ```bash
-export ADMIN_USERNAME=admin1 # single admin
-export ADMIN_USERNAME=admin1,admin2,admin3 # multiple admins
+export ALLOW_USERNAME=user1
+export ALLOW_USERNAME=user1,user2,user3
 ```
 
-### GROUP_ID
+_Changed in v2_
+
+### ALLOW_GROUP
 
 Telegram group ID, separated by a comma. Users in this group will be able to use the bot __in group chat__.
+
+e.g.:
+```bash
+export ALLOW_GROUP=-12345,-23456
+```
+
+_Changed in v2_
+
+> About access control:
+>
+> 1. Allow all if `IS_PUBLIC=true`
+> 2. User in `ALLOW_ID` or `ALLOW_USERNAME` or `ADMIN_ID` can access the bot via private chat
+> 3. User in `ALLOW_GROUP` can access via specified group chat
+>
+> For more information, see `nazurin/middleware.py`.
+
+### CAPTION_IGNORE
+
+Caption items to ignore when generating image captions, separated by a comma.
+
+e.g.: 
+```bash
+export CAPTION_IGNORE=bookmarked
+```
+
+Default is none.
+
+_Added in v2_
 
 ### DATABASE
 
@@ -80,19 +120,25 @@ You can also implement your own database driver by creating a file under `databa
 
 ### STORAGE
 
-String, evaluated to list.
+A string list of storage names, separated by commas.
 
-Type of storage, default is `['Local']` which only uses `DOWNLOAD_DIR` as local storage.
+e.g.:
+```bash
+export STORAGE=Local,Telegram,Mega
+```
 
-Append the types of storage to the list, eg: `['Mega']`, `['Mega', 'GoogleDrive']`
+Default: `Local`
 
 Supported storage:
 
 |   Name  |                          Usage                         |   Config   |           Note          |
 | :-------: | :--------------------------------------------------: | :--------: | :---------------------: |
-|   Local  | Append `'Local'` to `STORAGE` |   `Local`  |         Default         |
+|   Local  | Append `Local` to `STORAGE` |   `Local`  |         Default         |
+|   Telegram| <https://github.com/y-young/nazurin/wiki/Telegram> |   `Telegram`  |         Added in v2 |
 | MEGA |   <https://github.com/y-young/nazurin/wiki/MEGA>   | `Mega` |                         |
 |  Google Drive  |              <https://github.com/y-young/nazurin/wiki/Google-Drive>              |   `GoogleDrive`  |  |
 |  OneDrive   |     <https://github.com/y-young/nazurin/wiki/OneDrive>  | `OneDrive`  | |
 
 Implement other storage by creating a file under `storage` with a `store` function.
+
+_Changed in v2_
