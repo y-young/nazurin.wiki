@@ -76,7 +76,7 @@ Before you start, you'll need to install `git`, `Python 3` and a brower.
 
 ### Configuration
 #### `STORAGE`
-Append `'OneDrive'`
+Append `OneDrive`
 #### `OD_CLIENT`
 The **Application(client) ID** from AAD
 #### `OD_SECRET`
