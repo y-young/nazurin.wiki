@@ -47,7 +47,7 @@ On heroku, add a buildpack to your application:
 
   Set IDs of groups in which all members have access to this bot, separated by commas.
 
-  e.g.: `GROUP_ID=-12345,-23456`
+  e.g.: `ALLOW_GROUP=-12345,-23456`
 
 - `ADMIN_ID`
 
@@ -69,9 +69,11 @@ On heroku, add a buildpack to your application:
   STORAGE = Mega,GoogleDrive
   ```
 
-- Local storage using `DOWNLOAD_DIR` is now an independent storage
+- Local storage is now an independent storage
 
   To use local storage, append `Local` to `STORAGE`, e.g.: `STORAGE=Local,Mega`
+
+  Instead of using `TEMP_DIR`, local storage now share `STORAGE_DIR` configuration with remote storage.
 
 - Telegram album channel is now a type of storage
 
