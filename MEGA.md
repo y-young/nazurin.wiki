@@ -1,6 +1,6 @@
 ### Configuration
 #### `STORAGE`
-Append `'Mega'`
+Append `Mega`
 #### `MEGA_USER`
 Login email
 #### `MEGA_PASS`
