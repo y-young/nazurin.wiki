@@ -9,7 +9,7 @@ Thus, if you're using a shared folder on your **Personal Drive**, there'll will 
 
 ### Configuration
 #### `STORAGE`
-Append `'GoogleDrive'`
+Append `GoogleDrive`
 
 #### `GD_FOLDER`
 Folder ID of `STORAGE_DIR` on your drive.
