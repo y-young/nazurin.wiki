@@ -12,11 +12,17 @@ Thus, if you're using a shared folder on your **Personal Drive**, there'll will 
 Append `GoogleDrive`
 
 #### `GD_FOLDER`
+
+**Required**
+
 Folder ID of `STORAGE_DIR` on your drive.
 
 Enter the folder and find it in the URL, eg: `https://drive.google.com/drive/u/1/folders/{FOLDER_ID}`
 
 #### `GD_CREDENTIALS` or `GOOGLE_APPLICATION_CREDENTIALS`
+
+**Required**
+
 Path to the key file or the content of it.
 
 `GD_CREDENTIALS` has higher priority than `GOOGLE_APPLICATION_CREDENTIALS`, if `GD_CREDENTIALS` is not set, then `GOOGLE_APPLICATION_CREDENTIALS` is used.
