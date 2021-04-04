@@ -76,12 +76,25 @@ Before you start, you'll need to install `git`, `Python 3` and a brower.
 
 ### Configuration
 #### `STORAGE`
+
 Append `OneDrive`
+
 #### `OD_CLIENT`
+
+**Required**
+
 The **Application(client) ID** from AAD
+
 #### `OD_SECRET`
+
+**Required**
+
 The **Client Secret** from AAD
+
 #### `OD_RF_TOKEN`
+
+**Required**
+
 The **Refresh Token** you got in the final step
 
 > This refresh token is only for first-time authorization, after which the bot will update the tokens automatically
