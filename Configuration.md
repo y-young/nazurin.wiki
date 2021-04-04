@@ -1,20 +1,30 @@
 ### ENV
 
+Optional
+
 The default option (`production`) uses Webhook mode, you can set to `development` to use polling mode.
 
 ### TOKEN
+
+**Required**
 
 API token of your bot, can be obtained from [@BotFather](https://t.me/BotFather).
 
 ### WEBHOOK_URL
 
+**Required if using webhook mode**
+
 Webhook URL to be set for Telegram server, must end with `/`. e.g.: `https://xxx.herokuapp.com/`
 
 ### PORT
 
+**Required if using webhook mode**
+
 Webhook port, automatically set if on Heroku.
 
 ### STORAGE_DIR
+
+Optional
 
 Storage directory, can be local or remote, will be created if not exists.
 
@@ -24,9 +34,13 @@ Default: `Pictures`
 
 **Notice: You need to add your bot to channel administrators**
 
+**Required**
+
 Telegram channel ID used for storing _messages_, messages sent to bot and containing URL entities will be forwarded here for reviewing.
 
 ### ADMIN_ID
+
+**Required**
 
 Telegram user ID(_not_ username) of the admin, some bot functions are restricted to admin user.
 
@@ -37,6 +51,8 @@ export ADMIN_ID=111111
 
 ### IS_PUBLIC
 
+Optional
+
 Whether to make this bot public, can be `true` or `false`.
 
 Default: `false`
@@ -44,6 +60,8 @@ Default: `false`
 _Added in v2_
 
 ### ALLOW_ID
+
+Optional
 
 Telegram user ID of the allowed users other than admin, separated by a comma, **ignored if `IS_PUBLIC=true`**.
 
@@ -61,6 +79,8 @@ _Changed in v2_
 
 ### ALLOW_USERNAME
 
+Optional
+
 Telegram username of the allowed users other than admin, without `@` prefix, separated by a comma, **ignored if `IS_PUBLIC=true`**.
 
 e.g.:
@@ -72,6 +92,8 @@ export ALLOW_USERNAME=user1,user2,user3
 _Changed in v2_
 
 ### ALLOW_GROUP
+
+Optional
 
 Telegram group ID, separated by a comma. Users in this group will be able to use the bot __in group chat__.
 
@@ -92,6 +114,8 @@ _Changed in v2_
 
 ### CAPTION_IGNORE
 
+Optional
+
 Caption items to ignore when generating image captions, separated by a comma.
 
 e.g.: 
@@ -104,6 +128,10 @@ Default is none.
 _Added in v2_
 
 ### DATABASE
+
+**Notice: Don't use local database on Heroku, or the data cannot be persisted"
+
+Optional
 
 Type of database.
 
@@ -119,6 +147,10 @@ Supported databases:
 You can also implement your own database driver by creating a file under `database` folder, and set this option to the name of driver class.
 
 ### STORAGE
+
+**Notice: Don't use local storage on Heroku, or the data cannot be persisted"
+
+Optional
 
 A string list of storage names, separated by commas.
 
