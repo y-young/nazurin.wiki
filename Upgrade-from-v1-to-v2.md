@@ -14,6 +14,7 @@ Default is none.
 Set `IS_PUBLIC=true` to share your bot with everyone, default to false.
 
 ## API Server with Nazurin Helper
+Coming soon...
 
 ## Ugoira support
 To support Pixiv ugoira gif preview (sent as mp4) in Telegram, you should have **ffmpeg** installed.
