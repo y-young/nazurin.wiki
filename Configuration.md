@@ -1,3 +1,7 @@
+To configure options, you have the following ways:
+1. Directly set envrionment variables
+2. Use `.env.example` as a template, modify the values and rename it to `.env`
+
 ### ENV
 
 Optional
@@ -124,6 +128,19 @@ export CAPTION_IGNORE=bookmarked
 ```
 
 Default is none.
+
+_Added in v2_
+
+### RETRIES
+
+Retry attempts after a failed requests.
+
+e.g.: 
+```bash
+export RETRIES=5
+```
+
+Default is 5.
 
 _Added in v2_
 
