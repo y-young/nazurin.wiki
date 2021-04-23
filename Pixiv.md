@@ -26,3 +26,12 @@ Language for possible tag translation, if translated name is unavailable, origin
 Use original name if not set, configured value will be set as `Accept-Language` in headers.
 
 Example: `zh-CN`, `en-US`
+
+### Ugoira support
+To support Pixiv ugoira gif preview (sent as mp4) in Telegram, you should have **ffmpeg** installed.
+
+For more information, refer to <https://ffmpeg.org/>, make sure libx264 encoder is installed.
+
+On heroku, add a buildpack to your application:
+
+`heroku buildpacks:add --index 1 https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git`
