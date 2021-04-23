@@ -25,6 +25,9 @@ On heroku, add a buildpack to your application:
 
 `heroku buildpacks:add --index 1 https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git`
 
+## Docker Installation (Beta)
+You can now deploy Nazurin with docker-compose using `docker-compose up -d --build`.
+
 ## Changes
 
 ### Authorization
@@ -83,6 +86,20 @@ On heroku, add a buildpack to your application:
   ALBUM_ID=-100123456
   STORAGE=Telegram,Mega
   ```
+
+- Local storage destination changed
+
+  Local data including collection (`STORAGE_DIR`) and temporary files (`TEMP_DIR`) are moved to `data` folder at application root.
+
+  Please create a folder named `data` in the main folder, and move `STORAGE_DIR` (Default is `Picutres`), `TEMP_DIR` (Default is `temp`) into the folder.
+
+### Database
+
+- Local storage destination changed
+
+  Local database files are moved to `data` folder at application root.
+
+  Please create a folder named `data` in the main folder, and move database files like `nazurin.json` and `pixiv.json` into the folder.
 
 ## Enhancement
 - Enhanced folder structure
