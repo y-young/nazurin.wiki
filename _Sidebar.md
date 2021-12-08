@@ -4,6 +4,7 @@
 
 ## Site
 1. [Pixiv](https://github.com/y-young/nazurin/wiki/Pixiv)
+2. [Wallhaven](https://github.com/y-young/nazurin/wiki/Wallhaven)
 
 ## Database
 1. [TinyDB](https://github.com/y-young/nazurin/wiki/TinyDB)
