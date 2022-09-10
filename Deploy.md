@@ -42,6 +42,14 @@
 4. Run `python ./tools/set_fly_secrets.py` to setup the environment variables as secrets on fly.io
 5. Run `fly deploy` to deploy the app, check the logs to see if there's any error
 
+#### Migrate from Heroku
+
+1. Install flyctl, sign up and sign in, refer to https://fly.io/docs/hands-on/install-flyctl/
+2. Use this tool to migrate your app: https://fly.io/launch/heroku
+3. Run `fly config save` to save your configuration file locally for future operations
+4. Update the port and webhook URL: `fly secrets set PORT=8080 WEBHOOK_URL=https://YOUR_APP_NAME.fly.dev/`
+5. The application should restart automatically, check the logs to see if there's any error
+
 ### Deploy on Heroku
 
 > **Caution**: Starting November 28, 2022, Heroku will stop offering free product plans and plan to start shutting down free dynos and data services
