@@ -15,6 +15,8 @@
 
 ### Deploy on Fly.io
 
+> Note: The 256MB free RAM on fly.io is not enough to run ffmpeg convertion (Pixiv ugoira to mp4), scaling to 512MB should work but will introduce extra costs.
+
 #### Fresh Setup
 
 1. Install flyctl, sign up and sign in, refer to https://fly.io/docs/hands-on/install-flyctl/
