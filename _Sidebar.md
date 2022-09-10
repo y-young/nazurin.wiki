@@ -1,6 +1,7 @@
 ## Basics
 1. [Configuration](https://github.com/y-young/nazurin/wiki/Configuration)
-2. [Upgrade from v1 to v2](https://github.com/y-young/nazurin/wiki/Upgrade-from-v1-to-v2)
+2. [Deploy](https://github.com/y-young/nazurin/wiki/Deploy)
+3. [Upgrade from v1 to v2](https://github.com/y-young/nazurin/wiki/Upgrade-from-v1-to-v2)
 
 ## Site
 1. [Pixiv](https://github.com/y-young/nazurin/wiki/Pixiv)
