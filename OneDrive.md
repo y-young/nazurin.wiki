@@ -36,7 +36,7 @@ For personal Microsoft account, you may need to purchase Azure Active Directory 
 
 #### Authorization and Get Refresh Token
 
-Before you start, you'll need to install `git`, `Python 3` and a brower.
+Before you start, you'll need to install `git`, `Python 3` and a browser.
 
 1. Get the tool
 
